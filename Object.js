@@ -31,6 +31,7 @@ console.log(person.location.city);
 // Bracket notation access
 console.log(person["age"]); 
 console.log(person.location["zip"]);
+console.log(person["location"]["city"]);
 
 
 person.age = 26;   //MODIFY PROPERTY

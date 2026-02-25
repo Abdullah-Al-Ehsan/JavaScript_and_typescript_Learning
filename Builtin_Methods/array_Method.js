@@ -64,24 +64,27 @@ IMPORTANT ARRAY LOOPS:
 
 const numbers = [1, 2, 3, 4, 5];
 
-numbers.forEach(function(num) {
-    console.log(num);  // Prints: 1, 2, 3, 4, 5
+numbers.forEach(                 //forEach() itself a built-in function
+    function(num) {             // callback function
+    console.log(num);  
+});  // Prints: 1, 2, 3, 4, 5
+
+
+// map 
+const doubled = numbers.map(
+    function(num) {
+    return num * 2;   // [2, 4, 6, 8, 10]
 });
 
 
-// map -
-const doubled = numbers.map(function(num) {
-    return num * 2;  // [2, 4, 6, 8, 10]
-});
-
-
-// filter -
+// filter 
 const big = numbers.filter(function(num) {
     return num > 3;  // [4, 5]
 });
 
 
 // find - Find FIRST item that matches
-const found = numbers.find(function(num) {
+const found = numbers.find(
+    function(num) {
     return num > 3;  // Returns 4 (first match)
 });
