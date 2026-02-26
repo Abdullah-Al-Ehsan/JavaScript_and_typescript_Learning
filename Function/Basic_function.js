@@ -29,6 +29,8 @@ const multiply = (a, b) => {
 console.log(multiply(4, 5)); 
 
 
+let add = (x,y) => x+y;  //Arrow function without {...} and return; 
+
 
 // DEFAULT PARAMETER
 function greetUser(name = "Guest") {

@@ -2,14 +2,6 @@
 ============================================
 VARIABLES - Store data/values
 ============================================
-
-3 WAYS TO DECLARE:
-1. var   - Old way (avoid using)
-2. let   - Can change value later
-3. const - Cannot change value (constant)
-
-RULE: Use const by default, let only when you need to change value
-============================================
 */
 
 // const - Cannot be changed
@@ -31,3 +23,20 @@ const isActive = true;          // Boolean (true/false)
 const nothing = null;           // Null (intentionally empty)
 let notDefined;                 // undefined (not assigned yet)
 
+
+
+// Null and undefined :
+// undefined: variable declared but not initialize
+// null :  Intentionally set to "empty"
+
+let value;
+console.log(value);  // undefined
+let num=null;     // value == num
+
+function doNothing() {
+    // No return
+}
+console.log(doNothing()); // undefined
+
+const arr = [1, 2, 3];
+console.log(arr[10]);  // undefined

@@ -19,9 +19,9 @@ BLOCK SCOPE (let, const):
 // FUNCTION SCOPE (var)
 function testVar() {
     if(true){
-        var x = 10;  //var is function-scoped
+        var x = 10; 
     }
-    console.log(x);  //10 (accessible anywhere in function)
+    console.log(x);   //10
 }
 testVar();
 
@@ -30,10 +30,10 @@ testVar();
 // BLOCK SCOPE (let, const)
 function testLet() {
     if (true) {
-        let y = 20;  // let is block-scoped, accessible within if { } block.
-        const z = 30;  // const is also block-scoped
+        let y = 20;  
+        const z = 30;
     }
-    // console.log(y);  //ERROR! y not accessible here
+    console.log(y);  //ERROR! y not accessible here
 }
 testLet();
 
