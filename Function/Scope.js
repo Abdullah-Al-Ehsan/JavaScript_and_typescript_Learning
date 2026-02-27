@@ -46,33 +46,3 @@ function showGlobal() {
     console.log(globalVar); 
 }
 showGlobal();
-
-
-
-
-//Why let/const is better
-
-function scopeExample() {
-   
-    // var can be accessed before declaration (hoisting)
-    console.log(a);  // undefined 
-    var a=5;
-
-    console.log(b);  // b is not defined
-}
-//scopeExample();
-
-
-
-
-function Example2() {
-    
-    a=5;
-    var a;  //can be declare after assign value
-
-     //let/const cannot be accessed before declaration
-    console.log(b);   //Cannot access 'b' before initialization
-    let b=5;
-
-}
- Example2();
