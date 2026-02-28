@@ -1,3 +1,5 @@
+
+//call me back when you're done
 // A simple callback example
 
 function greet(name, callback) {          // callback = Goodbye function memory address (ref)
