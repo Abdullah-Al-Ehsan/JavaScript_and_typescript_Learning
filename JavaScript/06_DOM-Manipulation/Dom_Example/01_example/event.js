@@ -12,19 +12,16 @@ const styleBtn = document.getElementById("styleBtn");
 
 // 2. Adding New Element
 
-addBtn.addEventListener("click", function () {
+addBtn.addEventListener("click", function() {
 
     // Create new element
-    const newItem = document.createElement("li");
-
+    const newItem = document.createElement("li");    // Create the element (in memory, not on page yet)
     // Add text
-    newItem.textContent = "New Item";
-
+    newItem.innerText = "New Item";      // Add text inside it  [ <li> New Items </li> ]
     // Add class
-    newItem.classList.add("item");
-
+    newItem.classList.add("item");     // Add a class to it  [ <li class="item">New Item</li> ]
     // Append to parent
-    list.appendChild(newItem);
+    list.appendChild(newItem);        // now add it into the parent [ id = 'list']
 
     console.log("Child Nodes:", list.childNodes);
     console.log("Parent Node:", newItem.parentNode);
@@ -33,15 +30,16 @@ addBtn.addEventListener("click", function () {
 
 
 
+
 // 3. Removing Last Element
 
-removeBtn.addEventListener("click", function () {
+removeBtn.addEventListener("click", function() {
 
     // Access children elements
     const children = list.children;
-
-    if (children.length > 0) {
-        list.removeChild(children[children.length - 1]);
+    let size = children.length;    //total children in "list"
+    if(size > 0) {
+        list.removeChild(children[size - 1]);    //remove last item from "list"
     }
 });
 
@@ -57,8 +55,5 @@ styleBtn.addEventListener("click", function () {
     // Inline style manipulation
     title.style.color = "red";
     title.style.backgroundColor = "yellow";
-
-    // Toggle class
-    list.classList.toggle("active");
 
 });

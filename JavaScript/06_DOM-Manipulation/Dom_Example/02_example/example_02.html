@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple DOM Example</title>
+</head>
+<body>
+    <h1>Simple Input Update Example</h1>
+    
+    <input type="text" id="nameInput" placeholder="Enter your name">
+    <button id="updateBtn">Update Text</button>
+    
+    <p id="displayText">Your name </p>
+
+
+
+    <script>
+        // Get references to each elements
+        const inputField = document.getElementById('nameInput');
+        const updateButton = document.getElementById('updateBtn');
+        const displayParagraph = document.getElementById('displayText');
+
+        // Add event listener to the button
+        updateButton.addEventListener('click', function() {
+           
+            const inputValue = inputField.value;  // Get the value from the text field
+            displayParagraph.innerText = inputValue;  // Update <p> with the input value
+        });
+    </script>
+</body>
+</html>
+
+
