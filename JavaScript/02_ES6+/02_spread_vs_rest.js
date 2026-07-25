@@ -127,11 +127,9 @@ console.log("Sum:", add(...nums));
 // add(5,10,15)
 
 
-
 // Another useful example
 
 let maxNumber = Math.max(...nums);
-
 console.log("Maximum:", maxNumber);
 
 
