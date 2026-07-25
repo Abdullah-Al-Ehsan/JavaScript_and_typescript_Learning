@@ -23,7 +23,7 @@ addBtn.addEventListener("click", function() {
     // Append to parent
     list.appendChild(newItem);        // now add it into the parent [ id = 'list']
 
-    console.log("Child Nodes:", list.childNodes);
+    console.log("Child Nodes:", list.childNodes);       //list er childs browser er console e dekhabe
     console.log("Parent Node:", newItem.parentNode);
 });
 

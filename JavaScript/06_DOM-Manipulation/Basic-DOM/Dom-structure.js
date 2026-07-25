@@ -7,10 +7,10 @@ When a browser loads HTML, it converts it into a tree of objects called the Docu
 JavaScript can read and change this tree in real time — that's DOM manipulation.
 
 document
-└── html
-    ├── head
+└── <html>
+    ├── <head>
     │   └── title → "My Page"
-    └── body
+    └── <body>
         ├── h1 → "Hello"
         └── div#app
             └── p.text → "World"

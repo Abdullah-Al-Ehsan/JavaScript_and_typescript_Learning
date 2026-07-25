@@ -81,7 +81,7 @@ let person = {
 };
 
 // copy object
-let personCopy = {...person};
+let personCopy = {...person, Job: "Software Engineer"};  // new property added
 
 console.log("Person:", person);
 console.log("Copied Person:", personCopy);
