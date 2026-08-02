@@ -65,10 +65,11 @@ console.log(car.stop());   // "Car stopped!"
 // LOOP THROUGH OBJECT
 const student = { name: "Alice", age: 20, grade: "A" };
 
-for (let key in student) {
-    console.log(key);
-    console.log(student[key]);
+for (let i in student) {
+    console.log(i);
+    console.log(student[i]);
 }
 
 console.log(Object.keys(student));    // ["name", "age", "grade"]
 console.log(Object.values(student));  // ["Alice", 20, "A"]
+console.log(Object.entries(student)); // [ ["name", "Alice"], ["age", 20], ["grade", "A"] ]
