@@ -22,7 +22,6 @@ const person = {
         }
 };
 
-
 // Dot notation access
 console.log(person.name); 
 console.log(person.skills[1]);
@@ -33,14 +32,9 @@ console.log(person["age"]);
 console.log(person.location["zip"]);
 console.log(person["location"]["city"]);
 
-
 person.age = 26;   //MODIFY PROPERTY
-
 person.country = "USA";  //ADD NEW PROPERTY
-
 delete person.isStudent;  //DELETE PROPERTY
-
-
 
 
 // OBJECT WITH METHOD (function inside object)
@@ -58,7 +52,6 @@ const car = {
 };
 console.log(car.start());  // "Car started!"
 console.log(car.stop());   // "Car stopped!"
-
 
 
 
