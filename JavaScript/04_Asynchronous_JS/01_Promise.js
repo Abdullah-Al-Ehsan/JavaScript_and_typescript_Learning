@@ -27,17 +27,12 @@ PROMISE STATES:
 
 
 
-
 /*
  ─────────────────────────────────────────────
  1. CREATING A PROMISE
  ─────────────────────────────────────────────
-  1: new Promise() object is created.
-  2: The function inside new Promise() runs immediately.
-  3: success = true
-  4: resolve() function called. [resolve() is a callback function here]
-  5: now, only .then() will be run, value = "Operation succeeded!" [we pass it when we call resolve()]
  */
+
 const myPromise = new Promise( (resolve, reject) => {
   let success = true;
 
@@ -56,7 +51,13 @@ myPromise.then( (value) => {
     console.error("Rejected with:", error);
   });
 
-
+/*  
+  1: new Promise() object is created.
+  2: The function inside new Promise() runs immediately.
+  3: success = true
+  4: resolve() function called. [resolve() is a callback function here]
+  5: now, only .then() will be run, value = "Operation succeeded!" [we pass it when we call resolve()]
+ */
 
 
 
