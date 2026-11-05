@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS object Notation</title>
+
+    <style>
+     #post-list 
+     {
+         max-width: 1200px;
+         margin: 0 auto;
+         display: grid;
+         grid-template-columns: repeat(3, 1fr);
+         grid-gap: 20px;
+     }
+
+     .postCard {
+        border: 1px solid black;
+        padding : 10px;
+        border-radius: 10px;
+        box-shadow: 1px 10px 1px 1px greenyellow;
+     }
+
+    </style>
+</head>
+<body>
+    
+    <button onclick="loadData()">Load Data</button>
+    <button onclick="loadPost()">Load Post</button>
+
+     <div id="post-list">
+        <!-- things will come/add from Post.js -->
+    </div>     
+      
+
+    <script src="Load.js"></script>
+    <script src="Post.js"></script>
+</body>
+</html>

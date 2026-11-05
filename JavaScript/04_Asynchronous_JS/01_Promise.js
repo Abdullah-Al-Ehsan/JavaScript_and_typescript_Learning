@@ -9,10 +9,7 @@ Why we use Promises:
 
 JavaScript runs one line at a time (single-threaded).
 But some tasks take time:
--Fetching data from server 
--Reading a file 
--Database query 
--setTimeout()
+-Fetching data from server, Reading a file , Database query, setTimeout()
 Promises are used to manage asynchronous operations in a clean and structured way.
 
 
@@ -21,10 +18,8 @@ PROMISE STATES:
   fulfilled → operation completed successfully
   rejected  → operation failed
 
- Once a promise is fulfilled or rejected, it is "settled"
- and its state can NEVER change again.
+ Once a promise is fulfilled or rejected, it is "settled" and its state can NEVER change again.
 */
-
 
 
 /*
@@ -56,7 +51,8 @@ myPromise.then( (value) => {
   2: The function inside new Promise() runs immediately.
   3: success = true
   4: resolve() function called. [resolve() is a callback function here]
-  5: now, only .then() will be run, value = "Operation succeeded!" [we pass it when we call resolve()]
+  5: myPromise hold promise obj now. promise object = { State: fulfilled; Result: "Operation succeeded!" }
+  6: the value we give to resolve, becomes an argument recieved by .then((value) => {})
  */
 
 
@@ -67,15 +63,6 @@ myPromise.then( (value) => {
 /* ───────────────────────────────────────────
  3. REAL-WORLD EXAMPLE — In Depth
  ─────────────────────────────────────────────
-1. Fetch(3) Function called
-2. Promise created   -> promise{ State: pending; Result: undefined }
-3. setTimeout scheduled  -> 2s
-4. .then & .catch attached -> storing the func in internal lists
-5. 2 seconds pass
-6. user = undefined
-7. reject("user 3 not found") called   [callback func]
-8. Promise becomes Rejected, so .catch() runs instead of .then()
-9. Error printed
 */
 
 function Fetch(userId) {
@@ -100,12 +87,24 @@ function Fetch(userId) {
   sol.then( (user) => { console.log("User found:", user) }) 
   .catch( (err) => { console.log(err) });
 
+/*
+1. Fetch(3) Function called
+2. Promise created   -> promise{ State: pending; Result: undefined }
+3. setTimeout scheduled  -> 2s
+4. .then & .catch attached -> storing the func in internal lists
+5. 2 seconds pass
+6. user = undefined
+7. reject("user 3 not found") called   [callback func]
+8. Promise becomes Rejected, so .catch() runs instead of .then()
+9. Error printed
+*/
 
 
 
 
 
   
+
 /* ──────────────────────────────────────────
  4. PROMISE CHAINING
  ────────────────────────────────────────────

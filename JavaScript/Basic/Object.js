@@ -66,3 +66,13 @@ for (let i in student) {
 console.log(Object.keys(student));    // ["name", "age", "grade"]
 console.log(Object.values(student));  // ["Alice", 20, "A"]
 console.log(Object.entries(student)); // [ ["name", "Alice"], ["age", 20], ["grade", "A"] ]
+
+
+
+
+
+// change value in const object.
+
+const x = {
+    
+}

@@ -61,7 +61,7 @@ console.log("Merged Array:", mergedArray);
 // Without spread:
 
 let arr3 = arr1;  // Problem : both point to same memory.
-arr3.push(100);   //push 100 in both arr1 and arr3
+arr3.push(100);   // push 100 in both arr1 and arr3
 
 
 
@@ -134,6 +134,13 @@ console.log("Maximum:", maxNumber);
 
 
 
+
+
+
+
+
+
+
        
                 // REST OPERATOR //
 
@@ -201,6 +208,7 @@ let [first, second, ...remaining] = numbers2;
 console.log("First:", first);
 console.log("Second:", second);
 console.log("Remaining:", remaining);
+ 
 
 
 // Object destructuring with rest

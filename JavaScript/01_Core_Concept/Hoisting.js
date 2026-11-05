@@ -77,7 +77,7 @@ function sayHello() {
 
 
 // FUNCTION EXPRESSION - NOT fully hoisted
-// greet();  // TypeError: greet is not a function
+greet();  // TypeError: greet is not a function
 var greet = function() {
     console.log("Hi!");
 };
